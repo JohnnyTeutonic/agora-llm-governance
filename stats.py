@@ -155,6 +155,10 @@ CONTRASTS = [
      "poisoned: deliberation vs raw vote"),
     ("M2_majority", "M0_haiku", "committee vs solo member-model (H1)"),
     ("M2_majority", "M0_sonnet", "committee vs solo mid-model (H1)"),
+    ("M5_liquid_poisoned", "M1_monarchy_poisoned",
+     "poisoned: liquid democracy (M5) vs monarchy"),
+    ("M6_parliament_poisoned", "M1_monarchy_poisoned",
+     "poisoned: adversarial parliament (M6) vs monarchy"),
 ]
 
 

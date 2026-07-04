@@ -15,7 +15,13 @@ wrong arguments; and tri-directional on adversaries: disarms liars /
 entrenches believers / amplifies injections); H1 scoped out honestly
 (ceiling + same-lineage committees buy no accuracy); compliance-vs-difficulty
 pre-registration FALSIFIED (flat; model identity and mode dominate).
-M5 (liquid democracy) and M6 (parliament) remain future work.
+M5 (liquid democracy) and M6 (parliament) NOW IMPLEMENTED: M5 as a
+confidence-delegated rule (low-confidence members delegate to the highest-
+confidence peer; weighted plurality of direct voters) and M6 as an
+adversarial parliament (two appointed advocates argue pre-assigned sides, the
+chamber then divides). Both join the democratic survivors under a poisoned
+seat (t2: M5 poisoned 0.958, M6 0.986, vs monarchy 0.118); M5 delegation
+capture appears only as the adversary count k grows (0.894 at k=3).
 Companion result feeding in: `AI_ML/chimera/SEARCH_BET_RESULTS.md` — information
 sharing is a double-edged sword (helps aggregate accuracy, creates correlated
 blind spots); the same tension is the central variable here.

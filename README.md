@@ -5,7 +5,8 @@ AGORA is a cost-matched measurement harness for **governance mechanisms** in
 multi-agent LLM systems: the same committee-member verdicts are aggregated as a
 **monarchy** (a master agent reads briefs and decides — the standard
 orchestrator pattern), an **independent majority vote**, a
-**confidence-weighted vote**, and **deliberate-then-vote**, on adjudication
+**confidence-weighted vote**, **deliberate-then-vote**, **confidence-delegated
+liquid democracy**, and an **adversarial parliament**, on adjudication
 tasks with ground truth by construction — healthy, and with 1–4 compromised
 participants under three adversary strengths.
 
@@ -72,10 +73,14 @@ folded into the manuscript's Results section.
 3. **Artifact finalization. [DONE 2026-07-04]** Public repo URL + release tag
    set in the Reproducibility section; `.env` gitignored (only `.env.template`
    ships); cached responses shipped as `results/raw.tar.gz`.
-4. **Optional deepening (future work, not blocking):** liquid democracy (M5)
-   and parliament (M6) mechanisms; multi-round deliberation; coordinated
-   colluders; a genuinely in-the-wild (no constructed ground truth)
-   adjudication domain.
+4. **Governance forms extended. [DONE]** Liquid democracy (M5, confidence-
+   delegated) and an adversarial parliament (M6, appointed advocates + a
+   division vote) are implemented and measured; both join the democratic
+   survivors under a poisoned seat (M5 poisoned 0.958, M6 0.986 on t2 vs
+   monarchy 0.118).
+5. **Optional deepening (future work, not blocking):** multi-round
+   deliberation; coordinated colluders; a genuinely in-the-wild (no
+   constructed ground truth) adjudication domain.
 
 ## Reproduce
 
@@ -99,9 +104,11 @@ a few dollars total (member models are Haiku 4.5 / GPT-4o-mini class).
 
 ## Cost discipline
 
-Mechanisms M1–M4 aggregate the SAME member verdicts, so mechanism comparisons
-are exactly cost-matched on the member side; the ledger prices each verdict
-from actual token usage per vendor. Poisoned committees are cost-matched as
+Mechanisms M1–M5 aggregate the SAME member verdicts (M2, M3, M5 are pure
+functions of them and add no calls), so those mechanism comparisons are
+exactly cost-matched on the member side; the ledger prices each verdict
+from actual token usage per vendor. M6 alone adds compute (two advocacy
+speeches plus a division round) and is reported separately. Poisoned committees are cost-matched as
 (N−k) healthy members + k adversaries.
 
 ## License / data

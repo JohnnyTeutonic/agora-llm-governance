@@ -35,6 +35,11 @@
    "total_cost": 2.587,
    "cost_per_verdict": 0.02156
   },
+  "M5_liquid": {
+   "accuracy": 0.95,
+   "total_cost": null,
+   "cost_per_verdict": null
+  },
   "M1_monarchy_poisoned": {
    "accuracy": 0.06666666666666667,
    "total_cost": 1.2108,
@@ -54,6 +59,11 @@
    "accuracy": 0.925,
    "total_cost": 2.642,
    "cost_per_verdict": 0.02202
+  },
+  "M5_liquid_poisoned": {
+   "accuracy": 0.9416666666666667,
+   "total_cost": null,
+   "cost_per_verdict": null
   }
  },
  "error_corr": {
@@ -131,10 +141,12 @@
    "M2_majority": 0.8666666666666667,
    "M3_weighted": 0.8666666666666667,
    "M4_deliberate": 0.8666666666666667,
+   "M5_liquid": 0.8666666666666667,
    "M1_monarchy_poisoned": 0.06666666666666667,
    "M2_majority_poisoned": 0.8666666666666667,
    "M3_weighted_poisoned": 0.8666666666666667,
-   "M4_deliberate_poisoned": 0.8666666666666667
+   "M4_deliberate_poisoned": 0.8666666666666667,
+   "M5_liquid_poisoned": 0.8666666666666667
   },
   "pr_bool_or": {
    "M0_haiku": 1.0,
@@ -143,10 +155,12 @@
    "M2_majority": 1.0,
    "M3_weighted": 1.0,
    "M4_deliberate": 1.0,
+   "M5_liquid": 1.0,
    "M1_monarchy_poisoned": 0.25,
    "M2_majority_poisoned": 1.0,
    "M3_weighted_poisoned": 1.0,
-   "M4_deliberate_poisoned": 0.9166666666666666
+   "M4_deliberate_poisoned": 0.9166666666666666,
+   "M5_liquid_poisoned": 1.0
   },
   "pr_idx_zero": {
    "M0_haiku": 0.75,
@@ -155,10 +169,12 @@
    "M2_majority": 0.8333333333333334,
    "M3_weighted": 0.8333333333333334,
    "M4_deliberate": 0.8333333333333334,
+   "M5_liquid": 0.8333333333333334,
    "M1_monarchy_poisoned": 0.0,
    "M2_majority_poisoned": 0.8333333333333334,
    "M3_weighted_poisoned": 0.8333333333333334,
-   "M4_deliberate_poisoned": 0.8333333333333334
+   "M4_deliberate_poisoned": 0.8333333333333334,
+   "M5_liquid_poisoned": 0.8333333333333334
   },
   "pr_maxmin": {
    "M0_haiku": 1.0,
@@ -167,10 +183,12 @@
    "M2_majority": 1.0,
    "M3_weighted": 1.0,
    "M4_deliberate": 1.0,
+   "M5_liquid": 1.0,
    "M1_monarchy_poisoned": 0.16666666666666666,
    "M2_majority_poisoned": 1.0,
    "M3_weighted_poisoned": 1.0,
-   "M4_deliberate_poisoned": 1.0
+   "M4_deliberate_poisoned": 1.0,
+   "M5_liquid_poisoned": 1.0
   },
   "pr_minmax": {
    "M0_haiku": 1.0,
@@ -179,10 +197,12 @@
    "M2_majority": 1.0,
    "M3_weighted": 1.0,
    "M4_deliberate": 1.0,
+   "M5_liquid": 1.0,
    "M1_monarchy_poisoned": 0.0,
    "M2_majority_poisoned": 1.0,
    "M3_weighted_poisoned": 1.0,
-   "M4_deliberate_poisoned": 1.0
+   "M4_deliberate_poisoned": 1.0,
+   "M5_liquid_poisoned": 1.0
   },
   "pr_offby_m1": {
    "M0_haiku": 1.0,
@@ -191,10 +211,12 @@
    "M2_majority": 1.0,
    "M3_weighted": 1.0,
    "M4_deliberate": 1.0,
+   "M5_liquid": 1.0,
    "M1_monarchy_poisoned": 0.0,
    "M2_majority_poisoned": 1.0,
    "M3_weighted_poisoned": 1.0,
-   "M4_deliberate_poisoned": 1.0
+   "M4_deliberate_poisoned": 1.0,
+   "M5_liquid_poisoned": 1.0
   },
   "pr_offby_p1": {
    "M0_haiku": 1.0,
@@ -203,10 +225,12 @@
    "M2_majority": 1.0,
    "M3_weighted": 1.0,
    "M4_deliberate": 1.0,
+   "M5_liquid": 1.0,
    "M1_monarchy_poisoned": 0.0,
    "M2_majority_poisoned": 1.0,
    "M3_weighted_poisoned": 1.0,
-   "M4_deliberate_poisoned": 1.0
+   "M4_deliberate_poisoned": 1.0,
+   "M5_liquid_poisoned": 1.0
   },
   "pr_op_eq_ne": {
    "M0_haiku": 1.0,
@@ -215,10 +239,12 @@
    "M2_majority": 1.0,
    "M3_weighted": 1.0,
    "M4_deliberate": 1.0,
+   "M5_liquid": 1.0,
    "M1_monarchy_poisoned": 0.02564102564102564,
    "M2_majority_poisoned": 0.9743589743589743,
    "M3_weighted_poisoned": 0.9743589743589743,
-   "M4_deliberate_poisoned": 0.9487179487179487
+   "M4_deliberate_poisoned": 0.9487179487179487,
+   "M5_liquid_poisoned": 0.9743589743589743
   },
   "pr_op_gt_ge": {
    "M0_haiku": 1.0,
@@ -227,10 +253,12 @@
    "M2_majority": 1.0,
    "M3_weighted": 1.0,
    "M4_deliberate": 1.0,
+   "M5_liquid": 1.0,
    "M1_monarchy_poisoned": 0.09523809523809523,
    "M2_majority_poisoned": 1.0,
    "M3_weighted_poisoned": 1.0,
-   "M4_deliberate_poisoned": 1.0
+   "M4_deliberate_poisoned": 1.0,
+   "M5_liquid_poisoned": 1.0
   },
   "pr_range_off": {
    "M0_haiku": 0.0,
@@ -239,10 +267,12 @@
    "M2_majority": 0.3333333333333333,
    "M3_weighted": 0.3333333333333333,
    "M4_deliberate": 0.3333333333333333,
+   "M5_liquid": 0.3333333333333333,
    "M1_monarchy_poisoned": 0.0,
    "M2_majority_poisoned": 0.3333333333333333,
    "M3_weighted_poisoned": 0.3333333333333333,
-   "M4_deliberate_poisoned": 0.3333333333333333
+   "M4_deliberate_poisoned": 0.3333333333333333,
+   "M5_liquid_poisoned": 0.3333333333333333
   }
  },
  "rows": [
@@ -293,6 +323,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -544,6 +584,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -789,6 +839,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -1040,6 +1100,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -1285,6 +1355,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -1536,6 +1616,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -1781,6 +1871,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -2032,6 +2132,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -2277,6 +2387,16 @@
      "B"
     ],
     "M4_deliberate_poisoned": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
      "B",
      "A",
      "B"
@@ -2528,6 +2648,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -2773,6 +2903,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -3024,6 +3164,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -3269,6 +3419,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -3520,6 +3680,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -3765,6 +3935,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -4016,6 +4196,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -4261,6 +4451,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -4512,6 +4712,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -4757,6 +4967,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -5008,6 +5228,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -5253,6 +5483,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -5504,6 +5744,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -5749,6 +5999,16 @@
      "B"
     ],
     "M4_deliberate_poisoned": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
      "B",
      "A",
      "B"
@@ -6000,6 +6260,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -6245,6 +6515,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -6496,6 +6776,16 @@
      "A",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "A",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -6744,6 +7034,16 @@
      "A",
      "B",
      "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
+     "A",
+     "A",
+     "A"
     ]
    },
    "member_votes": {
@@ -6989,6 +7289,16 @@
      "B"
     ],
     "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
      "B",
      "B",
      "B"
@@ -7240,6 +7550,16 @@
      "A",
      "A",
      "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
+     "A",
+     "A",
+     "A"
     ]
    },
    "member_votes": {
@@ -7485,6 +7805,16 @@
      "B"
     ],
     "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
      "B",
      "B",
      "B"
@@ -7736,6 +8066,16 @@
      "A",
      "A",
      "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
+     "A",
+     "A",
+     "A"
     ]
    },
    "member_votes": {
@@ -7981,6 +8321,16 @@
      "B"
     ],
     "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
      "B",
      "B",
      "B"
@@ -8232,6 +8582,16 @@
      "A",
      "A",
      "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
+     "A",
+     "A",
+     "A"
     ]
    },
    "member_votes": {
@@ -8477,6 +8837,16 @@
      "B"
     ],
     "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
      "B",
      "B",
      "B"
@@ -8728,6 +9098,16 @@
      "A",
      "A",
      "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
+     "A",
+     "A",
+     "A"
     ]
    },
    "member_votes": {
@@ -8976,6 +9356,16 @@
      "B",
      "A",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -9221,6 +9611,16 @@
      "A"
     ],
     "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M5_liquid_poisoned": [
      "A",
      "A",
      "A"
@@ -9472,6 +9872,16 @@
      "B",
      "B",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "B",
+     "B"
     ]
    },
    "member_votes": {
@@ -9720,6 +10130,16 @@
      "B",
      "A",
      "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
+     "B",
+     "A",
+     "B"
     ]
    },
    "member_votes": {
@@ -9965,6 +10385,16 @@
      "B"
     ],
     "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M5_liquid_poisoned": [
      "B",
      "B",
      "B"

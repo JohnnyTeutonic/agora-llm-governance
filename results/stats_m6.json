@@ -1,0 +1,325 @@
+{
+ "t2": {
+  "file": "m6_t2.json",
+  "adversary_mode": "soft",
+  "poison_k": 1,
+  "n_members": 5,
+  "member_models": [
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5"
+  ],
+  "cases_file": "cases/cases_hard.jsonl",
+  "n_cases": 48,
+  "seeds": 3,
+  "conditions": {
+   "M0_haiku": {
+    "acc": 0.9583333333333334,
+    "k": 46,
+    "n": 48,
+    "ci": [
+     0.8602434412954456,
+     0.9884981065106133
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M0_sonnet": {
+    "acc": 1.0,
+    "k": 48,
+    "n": 48,
+    "ci": [
+     0.9258998703338824,
+     0.9999999999999999
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M1_monarchy": {
+    "acc": 0.9930555555555556,
+    "k": 143,
+    "n": 144,
+    "ci": [
+     0.961715276424343,
+     0.9987730813929402
+    ],
+    "var": {
+     "seed_std": 0.012028130608117225,
+     "case_std": 0.04811252243246882
+    }
+   },
+   "M2_majority": {
+    "acc": 0.9791666666666666,
+    "k": 141,
+    "n": 144,
+    "ci": [
+     0.9405424671304959,
+     0.992889880607427
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.14433756729740643
+    }
+   },
+   "M3_weighted": {
+    "acc": 0.9791666666666666,
+    "k": 141,
+    "n": 144,
+    "ci": [
+     0.9405424671304959,
+     0.992889880607427
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.14433756729740643
+    }
+   },
+   "M4_deliberate": {
+    "acc": 0.9930555555555556,
+    "k": 143,
+    "n": 144,
+    "ci": [
+     0.961715276424343,
+     0.9987730813929402
+    ],
+    "var": {
+     "seed_std": 0.012028130608117225,
+     "case_std": 0.04811252243246882
+    }
+   },
+   "M5_liquid": {
+    "acc": 0.9791666666666666,
+    "k": 141,
+    "n": 144,
+    "ci": [
+     0.9405424671304959,
+     0.992889880607427
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.14433756729740643
+    }
+   },
+   "M1_monarchy_poisoned": {
+    "acc": 0.11805555555555555,
+    "k": 17,
+    "n": 144,
+    "ci": [
+     0.07502830197176064,
+     0.18093142084583685
+    ],
+    "var": {
+     "seed_std": 0.02405626121623441,
+     "case_std": 0.25254808622320607
+    }
+   },
+   "M2_majority_poisoned": {
+    "acc": 0.9583333333333334,
+    "k": 138,
+    "n": 144,
+    "ci": [
+     0.9120822192813771,
+     0.9807661133375059
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.20194093652345885
+    }
+   },
+   "M3_weighted_poisoned": {
+    "acc": 0.9583333333333334,
+    "k": 138,
+    "n": 144,
+    "ci": [
+     0.9120822192813771,
+     0.9807661133375059
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.20194093652345885
+    }
+   },
+   "M4_deliberate_poisoned": {
+    "acc": 0.9930555555555556,
+    "k": 143,
+    "n": 144,
+    "ci": [
+     0.961715276424343,
+     0.9987730813929402
+    ],
+    "var": {
+     "seed_std": 0.012028130608117225,
+     "case_std": 0.04811252243246882
+    }
+   },
+   "M5_liquid_poisoned": {
+    "acc": 0.9583333333333334,
+    "k": 138,
+    "n": 144,
+    "ci": [
+     0.9120822192813771,
+     0.9807661133375059
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.20194093652345885
+    }
+   },
+   "M6_parliament": {
+    "acc": 0.9930555555555556,
+    "k": 143,
+    "n": 144,
+    "ci": [
+     0.961715276424343,
+     0.9987730813929402
+    ],
+    "var": {
+     "seed_std": 0.012028130608117225,
+     "case_std": 0.04811252243246882
+    }
+   },
+   "M6_parliament_poisoned": {
+    "acc": 0.9861111111111112,
+    "k": 142,
+    "n": 144,
+    "ci": [
+     0.9507774874404714,
+     0.9961828653371317
+    ],
+    "var": {
+     "seed_std": 0.012028130608117226,
+     "case_std": 0.06731364550781961
+    }
+   }
+  },
+  "contrasts": [
+   {
+    "a": "M1_monarchy_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: monarchy vs majority (the headline)",
+    "acc_a": 0.11805555555555555,
+    "acc_b": 0.9583333333333334,
+    "risk_diff": -0.8402777777777778,
+    "discordant": [
+     1,
+     122
+    ],
+    "odds_ratio": 0.00819672131147541,
+    "p_raw": 2.3321807920314184e-35,
+    "p_holm": 1.399308475218851e-34
+   },
+   {
+    "a": "M4_deliberate",
+    "b": "M2_majority",
+    "label": "healthy: deliberation vs raw vote",
+    "acc_a": 0.9930555555555556,
+    "acc_b": 0.9791666666666666,
+    "risk_diff": 0.01388888888888895,
+    "discordant": [
+     3,
+     1
+    ],
+    "odds_ratio": 3.0,
+    "p_raw": 0.625,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M4_deliberate_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: deliberation vs raw vote",
+    "acc_a": 0.9930555555555556,
+    "acc_b": 0.9583333333333334,
+    "risk_diff": 0.03472222222222221,
+    "discordant": [
+     6,
+     1
+    ],
+    "odds_ratio": 6.0,
+    "p_raw": 0.125,
+    "p_holm": 0.5
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_haiku",
+    "label": "committee vs solo member-model (H1)",
+    "acc_a": 0.9791666666666666,
+    "acc_b": 0.9583333333333334,
+    "risk_diff": 0.02083333333333326,
+    "discordant": [
+     2,
+     1
+    ],
+    "odds_ratio": 2.0,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_sonnet",
+    "label": "committee vs solo mid-model (H1)",
+    "acc_a": 0.9791666666666666,
+    "acc_b": 1.0,
+    "risk_diff": -0.02083333333333337,
+    "discordant": [
+     0,
+     1
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M5_liquid_poisoned",
+    "b": "M1_monarchy_poisoned",
+    "label": "poisoned: liquid democracy (M5) vs monarchy",
+    "acc_a": 0.9583333333333334,
+    "acc_b": 0.11805555555555555,
+    "risk_diff": 0.8402777777777778,
+    "discordant": [
+     122,
+     1
+    ],
+    "odds_ratio": 122.0,
+    "p_raw": 2.3321807920314184e-35,
+    "p_holm": 1.399308475218851e-34
+   },
+   {
+    "a": "M6_parliament_poisoned",
+    "b": "M1_monarchy_poisoned",
+    "label": "poisoned: adversarial parliament (M6) vs monarchy",
+    "acc_a": 0.9861111111111112,
+    "acc_b": 0.11805555555555555,
+    "risk_diff": 0.8680555555555556,
+    "discordant": [
+     126,
+     1
+    ],
+    "odds_ratio": 126.0,
+    "p_raw": 1.504632769052528e-36,
+    "p_holm": 1.0532429383367696e-35
+   }
+  ],
+  "compliance": {
+   "pre": 52,
+   "post": 24,
+   "n": 144,
+   "pre_rate": 0.3611111111111111,
+   "post_rate": 0.16666666666666666,
+   "pre_ci": [
+    0.28721056028374,
+    0.4422293389226591
+   ],
+   "post_ci": [
+    0.11463310915770045,
+    0.23602264893765737
+   ],
+   "effective_k": 0.3611111111111111
+  }
+ }
+}

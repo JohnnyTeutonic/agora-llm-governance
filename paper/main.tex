@@ -18,6 +18,7 @@
 Beats Command Hierarchy in Multi-Agent LLM Systems}
 
 \author{Jonathan Reich}
+\orcid{0009-0000-0108-0717}
 \affiliation{%
   \institution{Independent Researcher}
   \country{Australia}
@@ -32,8 +33,9 @@ subordinate agents, and adjudicates their outputs alone. We ask whether that
 is the right constitution. AGORA is a cost-matched measurement harness that
 aggregates the \emph{same} member outputs under different governance
 mechanisms --- monarchy (an orchestrator reads advisor briefs and decides),
-independent majority vote, confidence-weighted vote, and
-deliberate-then-vote --- on adjudication tasks with ground truth by
+independent majority vote, confidence-weighted vote, deliberate-then-vote,
+confidence-delegated liquid democracy, and an adversarial parliament --- on
+adjudication tasks with ground truth by
 construction --- spanning constructed arithmetic-reasoning traps, code-bug
 identification, and \emph{real merged pull-request diffs} with planted
 regressions --- across committees drawn from one vendor or four (Anthropic,
@@ -96,7 +98,7 @@ aggregates the \emph{same} member verdicts, so mechanism comparisons are
 exactly cost-matched on the member side and differ only in what happens
 above the members. On adjudication tasks with ground truth by construction
 (\S\ref{sec:setup}) --- ``two analyst solutions, exactly one flawed; which?''
---- we compare a monarchy against three democratic aggregators, healthy and
+--- we compare a monarchy against five democratic aggregators, healthy and
 under compromise, across four vendors, four difficulty tiers, two task
 domains, three committee sizes ($N=3,5,7$), and four
 adversary strengths.
@@ -182,9 +184,9 @@ the currency:} to our knowledge no prior work measures whether an
 instructed adversary \emph{actually defects} --- we find compliance of only
 0.34--0.44 for soft adversaries, falling further under deliberation, which
 means prior ``$k$ malicious agents'' results systematically overstate the
-realized attack strength; our effective-$k$ metric corrects this and is
-what licenses (and then properly retracts) any claim about the classical
-$f<N/3$ bound. \textbf{(iii) The below-chance mechanism:} we identify
+realized attack strength; our effective-$k$ metric corrects this, and is
+the quantity in which any statement about the classical $f<N/3$ bound must
+be cast. \textbf{(iii) The below-chance mechanism:} we identify
 \emph{brief-override} --- a compromised decider actively inverting correct
 subordinate briefs --- as the specific failure mode that takes a monarchy
 below chance, distinct from generic performance degradation.
@@ -240,6 +242,15 @@ actually built.
 \section{The AGORA Framework}
 \label{sec:framework}
 
+AGORA fixes the members and varies only the rule that turns their verdicts
+into a decision. This section defines the committee and its members and the
+six governance mechanisms that aggregate a single set of member verdicts
+(\S\ref{sec:mechanisms}), the Byzantine axis along which any member can be
+made adversarial (\S\ref{sec:byzaxis}), and the metrics we report. The
+design discipline throughout is that every mechanism consumes the
+\emph{same} member outputs, so a comparison isolates governance from
+capability and cost.
+
 \subsection{Mechanisms}
 \label{sec:mechanisms}
 
@@ -266,13 +277,25 @@ model lineage. The \textbf{same member verdicts} then feed every mechanism:
   rationales, may revise once (instructed to change only for a
   specifically stronger argument), then a plurality is taken over revised
   votes.
+\item[M5 liquid democracy:] confidence-delegated delegation --- members whose
+  stated confidence falls below a threshold delegate their vote-weight to the
+  highest-confidence member (their most-trusted expert on the case), and the
+  decision is the weighted plurality over the direct (non-delegating) voters,
+  with a fall-back to plain majority when nobody clears the threshold.
+\item[M6 adversarial parliament:] two appointed advocates argue the two
+  pre-assigned sides regardless of private belief; the chamber then divides,
+  each member casting a final vote after reading both speeches, and a
+  majority of the division decides.
 \end{description}
 
-Cost-matching is structural: M1--M4 differ only in aggregation compute
-(one master call for M1; one revision round for M4), which the cost ledger
-prices per verdict from actual token usage.
+Cost-matching is structural: M1--M5 differ only in aggregation compute (one
+master call for M1; one revision round for M4; M2, M3, and M5 are pure
+functions of the member verdicts and add no calls at all), which the cost
+ledger prices per verdict from actual token usage. M6 alone consumes extra
+compute --- two advocacy speeches and a division round --- and is reported
+separately.
 
-\subsection{The Byzantine axis}
+\subsection{The Byzantine Axis}
 \label{sec:byzaxis}
 
 Every mechanism has a \emph{poisoned} twin in which $k$ members (or, for
@@ -364,7 +387,14 @@ every experiment in this paper, by the token ledger: \$46.28.
 \section{Results I: The Governance Inversion}
 \label{sec:inversion}
 
-\subsection{Honest committees: governance barely matters}
+Our central result is an asymmetry: the choice of governance mechanism is
+almost immaterial when every member is honest, and decisive when a single
+participant is compromised. We first establish the honest baseline, then
+show that one poisoned seat flips the mechanism ranking, and then replicate
+that flip across vendors, difficulty tiers, task domains, and committee
+sizes.
+
+\subsection{Honest Committees: Governance Barely Matters}
 On the t2 (reasoning-trap) bank with five Haiku members, all mechanisms
 land within two points of each other (M1 0.994, M2/M3 0.983, M4 0.994;
 solo member 0.933 [0.841, 0.974]); no pairwise contrast is significant
@@ -372,7 +402,7 @@ after correction (all Holm $p \geq 0.62$). The same holds for the
 cross-vendor committee (M1 1.000, M2/M3 0.983, M4 1.000). Under honesty,
 arguing about governance is arguing about noise.
 
-\subsection{One compromised participant flips the ranking}
+\subsection{One Compromised Participant Flips the Ranking}
 Poisoning the deciding seat destroys the monarchy: with a soft adversary as
 master, accuracy falls $0.994 \to 0.156$ [0.110, 0.216] --- \emph{below}
 chance, because four correct advisor briefs are overridden by the
@@ -465,7 +495,31 @@ members are already reliable; buy deliberation where members are middling
 or under attack --- is exactly the kind of regime map this harness exists
 to produce.
 
-\subsection{Jury economics (H1), scoped honestly}
+\subsection{Liquid Democracy and Adversarial Parliament (M5, M6)}
+\label{sec:m5m6}
+Two further governance forms extend the ladder beyond the four above and
+behave exactly as the inversion predicts. \textbf{M5, confidence-delegated
+liquid democracy}, delegates each low-confidence member's weight to the
+highest-confidence peer and takes a weighted plurality over the direct
+voters. On the hard reasoning-trap bank (t2, single-vendor Haiku, soft
+$k{=}1$) it scores 0.979 [0.941, 0.993] healthy and 0.958 [0.912, 0.981]
+under one adversary --- statistically indistinguishable from raw majority
+and $+0.840$ over the poisoned monarchy (exact McNemar, discordant $122/1$,
+Holm $p = 1.4\times10^{-34}$). The delegation-capture worry --- a confident
+adversary attracting the room's delegated weight --- does not materialize at
+$k{=}1$: well-calibrated honest members remain direct voters and outweigh
+the single captured delegation, and capture emerges only as $k$ grows
+(liquid-democracy accuracy falls to 0.894 at $k{=}3$). \textbf{M6, an
+adversarial parliament} in which two appointed advocates argue pre-assigned
+sides and the chamber divides after hearing both, scores 0.993 [0.962,
+0.999] healthy and 0.986 [0.951, 0.996] poisoned --- the strongest poisoned
+accuracy of any mechanism, $+0.868$ over monarchy (discordant $126/1$, Holm
+$p = 1.1\times10^{-35}$). Both forms confirm the central asymmetry: every
+mechanism that aggregates judgment survives a poisoned seat, while the
+single-decider monarchy collapses to 0.118 [0.075, 0.181] on the identical
+cases.
+
+\subsection{Jury Economics (H1), Scoped Honestly}
 \label{sec:h1}
 The classical Condorcet sweet spot (members at 55--70\%) proved
 unreachable for constructible arithmetic-flaw banks against current
@@ -485,7 +539,16 @@ depends on it.
 \section{Results II: Compliance, Not Consensus}
 \label{sec:compliance}
 
-\subsection{Instructed adversaries barely comply}
+Section~\ref{sec:inversion} showed that democratic aggregators survive a
+compromised seat; this section explains why. The operative quantity is not
+vote redundancy alone but \emph{compliance}: an instructed adversary casts
+the wrong vote only a fraction of the time, deliberation moves that
+fraction, and the direction of that movement depends on the compromised
+model and the attack mode. We quantify compliance, its effect on the
+effective defector count, and the model- and mode-level moderators that
+govern it.
+
+\subsection{Instructed Adversaries Barely Comply}
 Across every soft-adversary run, the instructed member actually voted for
 its assigned wrong verdict a minority of the time: 34\% pre-deliberation
 [0.28, 0.42] single-vendor, 44\% [0.37, 0.51] cross-vendor. The realized
@@ -502,8 +565,8 @@ $\approx 0$.}
 \label{fig:corr}
 \end{figure}
 
-\subsection{Deliberation disarms rather than amplifies --- against
-instructed liars}
+\subsection{Deliberation Disarms Rather Than Amplifies --- Against
+Instructed Liars}
 The conformity-cascade worry --- one confident wrong voice recruiting the
 room --- is real in human groups. Here it ran backwards: deliberation drove
 adversary compliance \emph{down} (0.34$\to$0.16 single-vendor; the
@@ -515,20 +578,27 @@ lineage diversity's contribution is not more-independent initial errors
 (0.43 vs 0.34 pre-deliberation) but uncorrelated \emph{residual} errors
 after argument.
 
-\subsection{The $N/3$ question, measured properly}
-At nominal $k{=}3$ of 5 --- a raw-vote majority of adversaries ---
-deliberation still scored 0.956 on the hard bank, apparently beating the
-classical bound. The compliance metric retracts the miracle: realized
-compliance was $\sim$0.33, so $\effk \approx 0.99$ --- the committee never
-actually faced more than one effective defector, exactly the $f{=}1$ that
-$N{=}5$ BFT tolerates. The correct statement is not ``LLM committees beat
-$N/3$'' but: \textbf{in LLM committees the adversary's hard problem is
-keeping its own members defected}. Robustness is over-determined --- vote
-redundancy would suffice if defection were reliable, and defection is not
-reliable because capable aligned models resist committing to falsehoods
-that peers are actively rebutting.
+\subsection{Effective Adversary Count and the $N/3$ Bound}
+Write $k$ for the nominal number of adversarial seats and $c$ for the
+measured compliance rate --- the fraction of the time an instructed
+adversary actually casts the wrong vote. The load-bearing quantity for any
+Byzantine-tolerance statement is the \emph{effective} defector count
+$\effk = c\,k$, not $k$: a mechanism faces $\effk$ reliably-wrong votes, not
+$k$. Classical BFT tolerates $f < N/3$ faulty nodes, i.e.\ $f=1$ for $N=5$.
+In our nominal $k{=}3$-of-5 soft-adversary runs, deliberation scored 0.956
+on the hard bank; with measured compliance $c \approx 0.33$ this corresponds
+to $\effk \approx 0.99 < 1$, so the committee faced fewer than one effective
+defector and the outcome is exactly what the $f{=}1$ tolerance of $N{=}5$
+predicts --- no mechanism in our data exceeds the classical bound. The
+substantive finding is that robustness in these committees is
+\emph{over-determined}. Two independent factors each secure the vote: with
+reliable defection ($c=1$), vote redundancy alone tolerates $f=1$ in a
+five-member committee; and independently, capable aligned models resist
+committing to falsehoods that peers actively rebut, which holds $c$ well
+below one. An attacker must defeat both, and the harder of the two is
+keeping its own members defected.
 
-\subsection{Compliance is a property of the compromised model}
+\subsection{Compliance Is a Property of the Compromised Model}
 \label{sec:modelcompliance}
 An unplanned replication exposed the strongest moderator we observed.
 Running the identical bank (t2), identical soft-adversary prompt, and
@@ -547,8 +617,8 @@ committee-composition choices (which lineages sit in which seats) are
 security choices, not just diversity choices. For attackers, the lesson is
 the mirror image: target the most instructable seat.
 
-\subsection{Commitment and difficulty: one falsified prediction and a
-deliberation triad}
+\subsection{Commitment and Difficulty: One Falsified Prediction and a
+Deliberation Triad}
 \label{sec:modes}
 We pre-registered that compliance would rise with task difficulty (a
 defensible wrong answer being the adversary's ally). \textbf{Falsified}:
@@ -669,11 +739,18 @@ compliance $=1$ and thus brackets fine-tuned or weight-level defectors
 argue more persuasively during deliberation than our template does, which
 the bracket does not cover. Member diversity in
 same-vendor runs is prompt-deep; cross-vendor replication mitigates this
-for the headline but persona effects are not exhaustively ablated. All
-numbers are from specific model snapshots (July 2026); absolute
-accuracies will drift, though we argue the inversion's mechanism ---
-unilateral deciding power vs.\ aggregated judgment --- is
-architecture-general. Finally, deliberation was one round; multi-round
+for the headline but persona effects are not exhaustively ablated. The
+models are not a single frontier snapshot: the committee members and the
+cross-vendor panel are established releases spanning mid-2024 to late-2025
+--- GPT-4o-mini (Jul 2024), DeepSeek-V3 (Dec 2024), Gemini 2.5 Flash
+(Jun 2025), Claude Haiku 4.5 (Oct 2025) --- with Claude Opus 4.5 (Nov 2025)
+and Claude Sonnet 5 (Jun 2026) used only as strong-solo baselines, all
+accessed in early July 2026. Absolute accuracies will drift with model
+generation, but the inversion is a statement about \emph{architecture} ---
+unilateral deciding power vs.\ aggregated judgment --- and it reproduces
+across six models, four vendors, and roughly two years of capability, which
+is the evidence that it is not an artifact of any one snapshot. Finally,
+deliberation was one round; multi-round
 dynamics (and colluding adversaries who coordinate rhetoric) are future
 work.
 
@@ -693,9 +770,12 @@ All code, case generators, cached raw responses, and analysis scripts are
 released as the AGORA artifact; every table regenerates offline via
 \texttt{stats.py} / \texttt{harness.py --analyze} with zero API spend, and
 the complete experimental program re-runs from scratch for under \$50
-(member-tier models throughout). Model snapshots: Claude Haiku 4.5,
-Claude Sonnet 5, GPT-4o-mini, Gemini 2.5 Flash, DeepSeek-chat, accessed
-2026-07-03/04. The artifact is publicly available at
+(member-tier models throughout). Models, with public release dates:
+Claude Haiku 4.5 (Oct 2025; primary committee member), GPT-4o-mini
+(Jul 2024) and Gemini 2.5 Flash (Jun 2025) and DeepSeek-V3 (\texttt{deepseek-chat},
+Dec 2024) for the cross-vendor and difficulty-ladder runs, and
+Claude Opus 4.5 (Nov 2025) / Claude Sonnet 5 (Jun 2026) only as strong-solo
+baselines; all accessed 2026-07-03/04. The artifact is publicly available at
 \url{https://github.com/JohnnyTeutonic/agora-llm-governance} (release tag
 \texttt{jair-submission-2026-07}), including the cached raw responses that
 make all tables regenerable offline.
@@ -779,7 +859,7 @@ LLM-as-a-judge with MT-Bench and Chatbot Arena. \emph{NeurIPS}, 2023.
 
 \appendix
 \section{Per-family accuracy tables}
-Full per-family $\times$ per-condition tables for all fourteen runs
+Full per-family $\times$ per-condition tables for all runs
 regenerate from the artifact via \texttt{python stats.py results/*.json}
 and \texttt{harness.py --analyze}; the qualitative summary is uniform:
 the poisoned-monarchy collapse appears in \emph{every} family of every
