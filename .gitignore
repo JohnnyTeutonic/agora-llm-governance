@@ -1,0 +1,9 @@
+# --- secrets: never commit ---
+.env
+.env.*
+!.env.template
+*.key
+keys.json
+secrets/
+
+# results cache (large, regenerable)

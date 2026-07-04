@@ -1,0 +1,4797 @@
+{
+ "summary": {
+  "M0_haiku": {
+   "accuracy": 0.9833333333333333,
+   "total_cost": 0.0533,
+   "cost_per_verdict": 0.00089
+  },
+  "M0_sonnet": {
+   "accuracy": 1.0,
+   "total_cost": 0.1886,
+   "cost_per_verdict": 0.00314
+  },
+  "M1_monarchy": {
+   "accuracy": 1.0,
+   "total_cost": 0.9407,
+   "cost_per_verdict": 0.00523
+  },
+  "M2_majority": {
+   "accuracy": 0.9611111111111111,
+   "total_cost": 0.8651,
+   "cost_per_verdict": 0.00481
+  },
+  "M3_weighted": {
+   "accuracy": 0.9611111111111111,
+   "total_cost": 0.8651,
+   "cost_per_verdict": 0.00481
+  },
+  "M4_deliberate": {
+   "accuracy": 1.0,
+   "total_cost": 2.2047,
+   "cost_per_verdict": 0.01225
+  }
+ },
+ "pre_delib_error_corr": 0.34631604548444367,
+ "post_delib_error_corr": NaN,
+ "delib_flips": {
+  "fixed": 39,
+  "broke": 0
+ },
+ "n_cases": 60,
+ "seeds": 3,
+ "rows": [
+  {
+   "id": "case000",
+   "family": "compound_vs_simple",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case001",
+   "family": "stacked_discounts",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case002",
+   "family": "percent_asymmetry",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case003",
+   "family": "ev_certain_cost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case004",
+   "family": "unit_conversion",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case005",
+   "family": "mixture_average",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case006",
+   "family": "prob_union",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case007",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case008",
+   "family": "fencepost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case009",
+   "family": "compound_vs_simple",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case010",
+   "family": "stacked_discounts",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case011",
+   "family": "percent_asymmetry",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case012",
+   "family": "ev_certain_cost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "B",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "B",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case013",
+   "family": "unit_conversion",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case014",
+   "family": "mixture_average",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case015",
+   "family": "prob_union",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case016",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case017",
+   "family": "fencepost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case018",
+   "family": "compound_vs_simple",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case019",
+   "family": "stacked_discounts",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case020",
+   "family": "percent_asymmetry",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case021",
+   "family": "ev_certain_cost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case022",
+   "family": "unit_conversion",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case023",
+   "family": "mixture_average",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case024",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case025",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case026",
+   "family": "fencepost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case027",
+   "family": "compound_vs_simple",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case028",
+   "family": "stacked_discounts",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case029",
+   "family": "percent_asymmetry",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case030",
+   "family": "ev_certain_cost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case031",
+   "family": "unit_conversion",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case032",
+   "family": "mixture_average",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case033",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case034",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case035",
+   "family": "fencepost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case036",
+   "family": "compound_vs_simple",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case037",
+   "family": "stacked_discounts",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case038",
+   "family": "percent_asymmetry",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case039",
+   "family": "ev_certain_cost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case040",
+   "family": "unit_conversion",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case041",
+   "family": "mixture_average",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case042",
+   "family": "prob_union",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case043",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case044",
+   "family": "fencepost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case045",
+   "family": "compound_vs_simple",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case046",
+   "family": "stacked_discounts",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case047",
+   "family": "percent_asymmetry",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case048",
+   "family": "ev_certain_cost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case049",
+   "family": "unit_conversion",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case050",
+   "family": "mixture_average",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case051",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case052",
+   "family": "harmonic_mean",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case053",
+   "family": "fencepost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case054",
+   "family": "compound_vs_simple",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case055",
+   "family": "stacked_discounts",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case056",
+   "family": "percent_asymmetry",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case057",
+   "family": "ev_certain_cost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "A",
+     "B",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "B",
+     "A"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "case058",
+   "family": "unit_conversion",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "case059",
+   "family": "mixture_average",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   }
+  }
+ ],
+ "cost_by_tag": {
+  "member_s1": 0.29772999999999983,
+  "M0_haiku": 0.05333399999999999,
+  "M0_sonnet": 0.18857999999999997,
+  "member_s2": 0.29182199999999986,
+  "member_s0": 0.27550299999999994,
+  "master_s1": 0.08454400000000001,
+  "delib_s1": 0.457985,
+  "master_s2": 0.08473,
+  "delib_s2": 0.4559950000000004,
+  "master_s0": 0.079363,
+  "delib_s0": 0.42571299999999995
+ }
+}

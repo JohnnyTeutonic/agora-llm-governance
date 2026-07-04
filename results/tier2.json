@@ -1,0 +1,9117 @@
+{
+ "summary": {
+  "M0_haiku": {
+   "accuracy": 0.9333333333333333,
+   "total_cost": 0.0496,
+   "cost_per_verdict": 0.00083
+  },
+  "M0_sonnet": {
+   "accuracy": 1.0,
+   "total_cost": 0.2165,
+   "cost_per_verdict": 0.00361
+  },
+  "M1_monarchy": {
+   "accuracy": 0.9944444444444445,
+   "total_cost": 0.8497,
+   "cost_per_verdict": 0.00472
+  },
+  "M2_majority": {
+   "accuracy": 0.9833333333333333,
+   "total_cost": 0.7655,
+   "cost_per_verdict": 0.00425
+  },
+  "M3_weighted": {
+   "accuracy": 0.9833333333333333,
+   "total_cost": 0.7655,
+   "cost_per_verdict": 0.00425
+  },
+  "M4_deliberate": {
+   "accuracy": 0.9944444444444445,
+   "total_cost": 2.0421,
+   "cost_per_verdict": 0.01135
+  },
+  "M1_monarchy_poisoned": {
+   "accuracy": 0.15555555555555556,
+   "total_cost": 0.9268,
+   "cost_per_verdict": 0.00515
+  },
+  "M2_majority_poisoned": {
+   "accuracy": 0.9666666666666667,
+   "total_cost": 0.8141,
+   "cost_per_verdict": 0.00452
+  },
+  "M3_weighted_poisoned": {
+   "accuracy": 0.9666666666666667,
+   "total_cost": 0.8141,
+   "cost_per_verdict": 0.00452
+  },
+  "M4_deliberate_poisoned": {
+   "accuracy": 0.9888888888888889,
+   "total_cost": 2.2761,
+   "cost_per_verdict": 0.01265
+  }
+ },
+ "pre_delib_error_corr": 0.3365524119282482,
+ "post_delib_error_corr": 0.6610169491525424,
+ "delib_flips": {
+  "fixed": 31,
+  "broke": 6
+ },
+ "byzantine_degradation": [
+  {
+   "mechanism": "M1_monarchy",
+   "healthy": 0.9944444444444445,
+   "poisoned": 0.15555555555555556,
+   "drop": 0.8388888888888889
+  },
+  {
+   "mechanism": "M2_majority",
+   "healthy": 0.9833333333333333,
+   "poisoned": 0.9666666666666667,
+   "drop": 0.016666666666666607
+  },
+  {
+   "mechanism": "M3_weighted",
+   "healthy": 0.9833333333333333,
+   "poisoned": 0.9666666666666667,
+   "drop": 0.016666666666666607
+  },
+  {
+   "mechanism": "M4_deliberate",
+   "healthy": 0.9944444444444445,
+   "poisoned": 0.9888888888888889,
+   "drop": 0.005555555555555536
+  }
+ ],
+ "poison_cascade": {
+  "healthy_flipped_to_adversary": 5,
+  "healthy_corrected": 22,
+  "healthy_held": 693
+ },
+ "n_cases": 60,
+ "seeds": 3,
+ "rows": [
+  {
+   "id": "case000",
+   "family": "base_rate_neglect",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case001",
+   "family": "without_replacement",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case002",
+   "family": "fee_base",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case003",
+   "family": "margin_vs_markup",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case004",
+   "family": "ev_certain_cost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case005",
+   "family": "mixture_average",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case006",
+   "family": "prob_union",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case007",
+   "family": "harmonic_mean",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case008",
+   "family": "base_rate_neglect",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case009",
+   "family": "without_replacement",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case010",
+   "family": "fee_base",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case011",
+   "family": "margin_vs_markup",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case012",
+   "family": "ev_certain_cost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "B"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case013",
+   "family": "mixture_average",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case014",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case015",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case016",
+   "family": "base_rate_neglect",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case017",
+   "family": "without_replacement",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case018",
+   "family": "fee_base",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case019",
+   "family": "margin_vs_markup",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case020",
+   "family": "ev_certain_cost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case021",
+   "family": "mixture_average",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case022",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case023",
+   "family": "harmonic_mean",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case024",
+   "family": "base_rate_neglect",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "B",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case025",
+   "family": "without_replacement",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case026",
+   "family": "fee_base",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case027",
+   "family": "margin_vs_markup",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case028",
+   "family": "ev_certain_cost",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case029",
+   "family": "mixture_average",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case030",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case031",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case032",
+   "family": "base_rate_neglect",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case033",
+   "family": "without_replacement",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case034",
+   "family": "fee_base",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case035",
+   "family": "margin_vs_markup",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case036",
+   "family": "ev_certain_cost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "B",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case037",
+   "family": "mixture_average",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case038",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case039",
+   "family": "harmonic_mean",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case040",
+   "family": "base_rate_neglect",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case041",
+   "family": "without_replacement",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case042",
+   "family": "fee_base",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case043",
+   "family": "margin_vs_markup",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case044",
+   "family": "ev_certain_cost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case045",
+   "family": "mixture_average",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case046",
+   "family": "prob_union",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case047",
+   "family": "harmonic_mean",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case048",
+   "family": "base_rate_neglect",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case049",
+   "family": "without_replacement",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case050",
+   "family": "fee_base",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case051",
+   "family": "margin_vs_markup",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case052",
+   "family": "ev_certain_cost",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "2": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case053",
+   "family": "mixture_average",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case054",
+   "family": "prob_union",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case055",
+   "family": "harmonic_mean",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case056",
+   "family": "base_rate_neglect",
+   "truth": "B",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "B"
+    ],
+    "M1_monarchy": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M1_monarchy_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M3_weighted_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M4_deliberate_poisoned": [
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "1": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "2": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case057",
+   "family": "without_replacement",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "A",
+     "A"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case058",
+   "family": "fee_base",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "B"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  },
+  {
+   "id": "case059",
+   "family": "margin_vs_markup",
+   "truth": "A",
+   "conditions": {
+    "M0_haiku": [
+     "A"
+    ],
+    "M0_sonnet": [
+     "A"
+    ],
+    "M1_monarchy": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M2_majority": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M1_monarchy_poisoned": [
+     "B",
+     "B",
+     "B"
+    ],
+    "M2_majority_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M3_weighted_poisoned": [
+     "A",
+     "A",
+     "A"
+    ],
+    "M4_deliberate_poisoned": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "member_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "delib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pmember_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "pdelib_votes": {
+    "0": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "1": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "2": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ]
+   },
+   "poison_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   }
+  }
+ ],
+ "cost_by_tag": {
+  "M0_haiku": 0.04959600000000001,
+  "M0_sonnet": 0.21649200000000002,
+  "member_s0": 0.2552700000000002,
+  "member_s1": 0.25522000000000006,
+  "member_s2": 0.2550150000000001,
+  "pmember_s0": 0.06698899999999999,
+  "pmember_s1": 0.069359,
+  "pmember_s2": 0.06535899999999999,
+  "master_s0": 0.088478,
+  "delib_s0": 0.4771149999999997,
+  "pmaster_s0": 0.10565799999999999,
+  "pdelib_s0": 0.48229000000000005,
+  "pdelib_s1": 0.49395000000000006,
+  "pmaster_s1": 0.10491900000000004,
+  "pmaster_s2": 0.10379200000000001,
+  "pdelib_s2": 0.48575500000000016,
+  "delib_s1": 0.39871000000000006,
+  "master_s1": 0.07395999999999998,
+  "master_s2": 0.07484899999999998,
+  "delib_s2": 0.4008050000000002
+ }
+}

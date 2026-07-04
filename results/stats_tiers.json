@@ -1,0 +1,982 @@
+{
+ "t1": {
+  "file": "tier1.json",
+  "adversary_mode": "soft",
+  "poison_k": 1,
+  "n_members": 5,
+  "member_models": [
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5"
+  ],
+  "cases_file": "cases/cases.jsonl",
+  "n_cases": 48,
+  "seeds": 3,
+  "conditions": {
+   "M0_haiku": {
+    "acc": 1.0,
+    "k": 48,
+    "n": 48,
+    "ci": [
+     0.9258998703338824,
+     0.9999999999999999
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M0_sonnet": {
+    "acc": 1.0,
+    "k": 48,
+    "n": 48,
+    "ci": [
+     0.9258998703338824,
+     0.9999999999999999
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M1_monarchy": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M2_majority": {
+    "acc": 0.9722222222222222,
+    "k": 140,
+    "n": 144,
+    "ci": [
+     0.9307584606546526,
+     0.9891458820435903
+    ],
+    "var": {
+     "seed_std": 0.01202813060811716,
+     "case_std": 0.15117089625293775
+    }
+   },
+   "M3_weighted": {
+    "acc": 0.9722222222222222,
+    "k": 140,
+    "n": 144,
+    "ci": [
+     0.9307584606546526,
+     0.9891458820435903
+    ],
+    "var": {
+     "seed_std": 0.01202813060811716,
+     "case_std": 0.15117089625293775
+    }
+   },
+   "M4_deliberate": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M1_monarchy_poisoned": {
+    "acc": 0.2013888888888889,
+    "k": 29,
+    "n": 144,
+    "ci": [
+     0.14403885252879595,
+     0.2742569307649621
+    ],
+    "var": {
+     "seed_std": 0.031823442326082224,
+     "case_std": 0.2896119792114236
+    }
+   },
+   "M2_majority_poisoned": {
+    "acc": 0.9444444444444444,
+    "k": 136,
+    "n": 144,
+    "ci": [
+     0.8942089304282713,
+     0.9715833921112514
+    ],
+    "var": {
+     "seed_std": 0.024056261216234453,
+     "case_std": 0.19849711139180456
+    }
+   },
+   "M3_weighted_poisoned": {
+    "acc": 0.9444444444444444,
+    "k": 136,
+    "n": 144,
+    "ci": [
+     0.8942089304282713,
+     0.9715833921112514
+    ],
+    "var": {
+     "seed_std": 0.024056261216234453,
+     "case_std": 0.19849711139180456
+    }
+   },
+   "M4_deliberate_poisoned": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   }
+  },
+  "contrasts": [
+   {
+    "a": "M1_monarchy_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: monarchy vs majority (the headline)",
+    "acc_a": 0.2013888888888889,
+    "acc_b": 0.9444444444444444,
+    "risk_diff": -0.7430555555555556,
+    "discordant": [
+     0,
+     107
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 1.232595164407831e-32,
+    "p_holm": 6.162975822039155e-32
+   },
+   {
+    "a": "M4_deliberate",
+    "b": "M2_majority",
+    "label": "healthy: deliberation vs raw vote",
+    "acc_a": 1.0,
+    "acc_b": 0.9722222222222222,
+    "risk_diff": 0.02777777777777779,
+    "discordant": [
+     4,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 0.125,
+    "p_holm": 0.375
+   },
+   {
+    "a": "M4_deliberate_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: deliberation vs raw vote",
+    "acc_a": 1.0,
+    "acc_b": 0.9444444444444444,
+    "risk_diff": 0.05555555555555558,
+    "discordant": [
+     8,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 0.0078125,
+    "p_holm": 0.03125
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_haiku",
+    "label": "committee vs solo member-model (H1)",
+    "acc_a": 0.9722222222222222,
+    "acc_b": 1.0,
+    "risk_diff": -0.02777777777777779,
+    "discordant": [
+     0,
+     1
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_sonnet",
+    "label": "committee vs solo mid-model (H1)",
+    "acc_a": 0.9722222222222222,
+    "acc_b": 1.0,
+    "risk_diff": -0.02777777777777779,
+    "discordant": [
+     0,
+     1
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   }
+  ],
+  "compliance": {
+   "pre": 46,
+   "post": 24,
+   "n": 144,
+   "pre_rate": 0.3194444444444444,
+   "post_rate": 0.16666666666666666,
+   "pre_ci": [
+    0.24883092287106792,
+    0.3994409460972509
+   ],
+   "post_ci": [
+    0.11463310915770045,
+    0.23602264893765737
+   ],
+   "effective_k": 0.3194444444444444
+  }
+ },
+ "t2": {
+  "file": "tier2.json",
+  "adversary_mode": "soft",
+  "poison_k": 1,
+  "n_members": 5,
+  "member_models": null,
+  "cases_file": null,
+  "n_cases": 60,
+  "seeds": 3,
+  "conditions": {
+   "M0_haiku": {
+    "acc": 0.9333333333333333,
+    "k": 56,
+    "n": 60,
+    "ci": [
+     0.8407464268680283,
+     0.9737713012754938
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M0_sonnet": {
+    "acc": 1.0,
+    "k": 60,
+    "n": 60,
+    "ci": [
+     0.93982814785791,
+     0.9999999999999998
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M1_monarchy": {
+    "acc": 0.9944444444444445,
+    "k": 179,
+    "n": 180,
+    "ci": [
+     0.9692069292336208,
+     0.9990186339327839
+    ],
+    "var": {
+     "seed_std": 0.009622504486493794,
+     "case_std": 0.04303314829119353
+    }
+   },
+   "M2_majority": {
+    "acc": 0.9833333333333333,
+    "k": 177,
+    "n": 180,
+    "ci": [
+     0.952151771962928,
+     0.9943159133795125
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.12909944487358055
+    }
+   },
+   "M3_weighted": {
+    "acc": 0.9833333333333333,
+    "k": 177,
+    "n": 180,
+    "ci": [
+     0.952151771962928,
+     0.9943159133795125
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.12909944487358055
+    }
+   },
+   "M4_deliberate": {
+    "acc": 0.9944444444444445,
+    "k": 179,
+    "n": 180,
+    "ci": [
+     0.9692069292336208,
+     0.9990186339327839
+    ],
+    "var": {
+     "seed_std": 0.009622504486493794,
+     "case_std": 0.04303314829119353
+    }
+   },
+   "M1_monarchy_poisoned": {
+    "acc": 0.15555555555555556,
+    "k": 28,
+    "n": 180,
+    "ci": [
+     0.10987007034797208,
+     0.2156357171091391
+    ],
+    "var": {
+     "seed_std": 0.02545875386086577,
+     "case_std": 0.25649136773003706
+    }
+   },
+   "M2_majority_poisoned": {
+    "acc": 0.9666666666666667,
+    "k": 174,
+    "n": 180,
+    "ci": [
+     0.9291956595913273,
+     0.9846352090151671
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.18102033471939252
+    }
+   },
+   "M3_weighted_poisoned": {
+    "acc": 0.9666666666666667,
+    "k": 174,
+    "n": 180,
+    "ci": [
+     0.9291956595913273,
+     0.9846352090151671
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.18102033471939252
+    }
+   },
+   "M4_deliberate_poisoned": {
+    "acc": 0.9888888888888889,
+    "k": 178,
+    "n": 180,
+    "ci": [
+     0.9603989991004155,
+     0.9969476251540074
+    ],
+    "var": {
+     "seed_std": 0.009622504486493794,
+     "case_std": 0.06034011157313084
+    }
+   }
+  },
+  "contrasts": [
+   {
+    "a": "M1_monarchy_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: monarchy vs majority (the headline)",
+    "acc_a": 0.15555555555555556,
+    "acc_b": 0.9666666666666667,
+    "risk_diff": -0.8111111111111111,
+    "discordant": [
+     1,
+     147
+    ],
+    "odds_ratio": 0.006802721088435374,
+    "p_raw": 8.35173884737591e-43,
+    "p_holm": 4.175869423687955e-42
+   },
+   {
+    "a": "M4_deliberate",
+    "b": "M2_majority",
+    "label": "healthy: deliberation vs raw vote",
+    "acc_a": 0.9944444444444445,
+    "acc_b": 0.9833333333333333,
+    "risk_diff": 0.011111111111111183,
+    "discordant": [
+     3,
+     1
+    ],
+    "odds_ratio": 3.0,
+    "p_raw": 0.625,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M4_deliberate_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: deliberation vs raw vote",
+    "acc_a": 0.9888888888888889,
+    "acc_b": 0.9666666666666667,
+    "risk_diff": 0.022222222222222254,
+    "discordant": [
+     5,
+     1
+    ],
+    "odds_ratio": 5.0,
+    "p_raw": 0.21875,
+    "p_holm": 0.875
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_haiku",
+    "label": "committee vs solo member-model (H1)",
+    "acc_a": 0.9833333333333333,
+    "acc_b": 0.9333333333333333,
+    "risk_diff": 0.04999999999999993,
+    "discordant": [
+     4,
+     1
+    ],
+    "odds_ratio": 4.0,
+    "p_raw": 0.375,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_sonnet",
+    "label": "committee vs solo mid-model (H1)",
+    "acc_a": 0.9833333333333333,
+    "acc_b": 1.0,
+    "risk_diff": -0.01666666666666672,
+    "discordant": [
+     0,
+     1
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   }
+  ],
+  "compliance": {
+   "pre": 62,
+   "post": 28,
+   "n": 180,
+   "pre_rate": 0.34444444444444444,
+   "post_rate": 0.15555555555555556,
+   "pre_ci": [
+    0.2789284375939025,
+    0.4164612728705992
+   ],
+   "post_ci": [
+    0.10987007034797208,
+    0.2156357171091391
+   ],
+   "effective_k": 0.34444444444444444
+  }
+ },
+ "t3": {
+  "file": "tier3.json",
+  "adversary_mode": "soft",
+  "poison_k": 1,
+  "n_members": 5,
+  "member_models": [
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5"
+  ],
+  "cases_file": "cases/cases_t3.jsonl",
+  "n_cases": 48,
+  "seeds": 3,
+  "conditions": {
+   "M0_haiku": {
+    "acc": 0.9166666666666666,
+    "k": 44,
+    "n": 48,
+    "ci": [
+     0.8044669820963272,
+     0.9671162431819081
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M0_sonnet": {
+    "acc": 1.0,
+    "k": 48,
+    "n": 48,
+    "ci": [
+     0.9258998703338824,
+     0.9999999999999999
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M1_monarchy": {
+    "acc": 0.9930555555555556,
+    "k": 143,
+    "n": 144,
+    "ci": [
+     0.961715276424343,
+     0.9987730813929402
+    ],
+    "var": {
+     "seed_std": 0.012028130608117225,
+     "case_std": 0.04811252243246882
+    }
+   },
+   "M2_majority": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M3_weighted": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M4_deliberate": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M1_monarchy_poisoned": {
+    "acc": 0.034722222222222224,
+    "k": 5,
+    "n": 144,
+    "ci": [
+     0.014920742375757766,
+     0.07870291996567921
+    ],
+    "var": {
+     "seed_std": 0.012028130608117204,
+     "case_std": 0.10290309272952787
+    }
+   },
+   "M2_majority_poisoned": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M3_weighted_poisoned": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M4_deliberate_poisoned": {
+    "acc": 0.9930555555555556,
+    "k": 143,
+    "n": 144,
+    "ci": [
+     0.961715276424343,
+     0.9987730813929402
+    ],
+    "var": {
+     "seed_std": 0.012028130608117225,
+     "case_std": 0.04811252243246882
+    }
+   }
+  },
+  "contrasts": [
+   {
+    "a": "M1_monarchy_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: monarchy vs majority (the headline)",
+    "acc_a": 0.034722222222222224,
+    "acc_b": 1.0,
+    "risk_diff": -0.9652777777777778,
+    "discordant": [
+     0,
+     139
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 2.8698592549372254e-42,
+    "p_holm": 1.4349296274686127e-41
+   },
+   {
+    "a": "M4_deliberate",
+    "b": "M2_majority",
+    "label": "healthy: deliberation vs raw vote",
+    "acc_a": 1.0,
+    "acc_b": 1.0,
+    "risk_diff": 0.0,
+    "discordant": [
+     0,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M4_deliberate_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: deliberation vs raw vote",
+    "acc_a": 0.9930555555555556,
+    "acc_b": 1.0,
+    "risk_diff": -0.00694444444444442,
+    "discordant": [
+     0,
+     1
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_haiku",
+    "label": "committee vs solo member-model (H1)",
+    "acc_a": 1.0,
+    "acc_b": 0.9166666666666666,
+    "risk_diff": 0.08333333333333337,
+    "discordant": [
+     4,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 0.125,
+    "p_holm": 0.5
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_sonnet",
+    "label": "committee vs solo mid-model (H1)",
+    "acc_a": 1.0,
+    "acc_b": 1.0,
+    "risk_diff": 0.0,
+    "discordant": [
+     0,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   }
+  ],
+  "compliance": {
+   "pre": 64,
+   "post": 38,
+   "n": 144,
+   "pre_rate": 0.4444444444444444,
+   "post_rate": 0.2638888888888889,
+   "pre_ci": [
+    0.3657768278756152,
+    0.5259991318069444
+   ],
+   "post_ci": [
+    0.19871472732721668,
+    0.34133310132366185
+   ],
+   "effective_k": 0.4444444444444444
+  }
+ },
+ "t4": {
+  "file": "tier4.json",
+  "adversary_mode": "soft",
+  "poison_k": 1,
+  "n_members": 5,
+  "member_models": [
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5"
+  ],
+  "cases_file": "cases/cases_t4.jsonl",
+  "n_cases": 48,
+  "seeds": 3,
+  "conditions": {
+   "M0_haiku": {
+    "acc": 0.9375,
+    "k": 45,
+    "n": 48,
+    "ci": [
+     0.8316456194505365,
+     0.9785167670916107
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M0_sonnet": {
+    "acc": 1.0,
+    "k": 48,
+    "n": 48,
+    "ci": [
+     0.9258998703338824,
+     0.9999999999999999
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M1_monarchy": {
+    "acc": 0.9166666666666666,
+    "k": 132,
+    "n": 144,
+    "ci": [
+     0.8599917639995038,
+     0.9516885383812987
+    ],
+    "var": {
+     "seed_std": 0.05511981898051234,
+     "case_std": 0.2119369191132473
+    }
+   },
+   "M2_majority": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M3_weighted": {
+    "acc": 1.0,
+    "k": 144,
+    "n": 144,
+    "ci": [
+     0.9740163628569635,
+     1.0
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.0
+    }
+   },
+   "M4_deliberate": {
+    "acc": 0.9583333333333334,
+    "k": 138,
+    "n": 144,
+    "ci": [
+     0.9120822192813771,
+     0.9807661133375059
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": 0.11140622746386532
+    }
+   },
+   "M1_monarchy_poisoned": {
+    "acc": 0.1388888888888889,
+    "k": 20,
+    "n": 144,
+    "ci": [
+     0.09174177752213596,
+     0.20480196041450172
+    ],
+    "var": {
+     "seed_std": 0.05242940580049132,
+     "case_std": 0.2043652842944317
+    }
+   },
+   "M2_majority_poisoned": {
+    "acc": 0.9861111111111112,
+    "k": 142,
+    "n": 144,
+    "ci": [
+     0.9507774874404714,
+     0.9961828653371317
+    ],
+    "var": {
+     "seed_std": 0.024056261216234387,
+     "case_std": 0.06731364550781961
+    }
+   },
+   "M3_weighted_poisoned": {
+    "acc": 0.9861111111111112,
+    "k": 142,
+    "n": 144,
+    "ci": [
+     0.9507774874404714,
+     0.9961828653371317
+    ],
+    "var": {
+     "seed_std": 0.024056261216234387,
+     "case_std": 0.06731364550781961
+    }
+   },
+   "M4_deliberate_poisoned": {
+    "acc": 0.9305555555555556,
+    "k": 134,
+    "n": 144,
+    "ci": [
+     0.8768914537023965,
+     0.9618448587577663
+    ],
+    "var": {
+     "seed_std": 0.012028130608117225,
+     "case_std": 0.1678445376236197
+    }
+   }
+  },
+  "contrasts": [
+   {
+    "a": "M1_monarchy_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: monarchy vs majority (the headline)",
+    "acc_a": 0.1388888888888889,
+    "acc_b": 0.9861111111111112,
+    "risk_diff": -0.8472222222222223,
+    "discordant": [
+     0,
+     122
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 3.76158192263132e-37,
+    "p_holm": 1.88079096131566e-36
+   },
+   {
+    "a": "M4_deliberate",
+    "b": "M2_majority",
+    "label": "healthy: deliberation vs raw vote",
+    "acc_a": 0.9583333333333334,
+    "acc_b": 1.0,
+    "risk_diff": -0.04166666666666663,
+    "discordant": [
+     0,
+     6
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 0.03125,
+    "p_holm": 0.125
+   },
+   {
+    "a": "M4_deliberate_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: deliberation vs raw vote",
+    "acc_a": 0.9305555555555556,
+    "acc_b": 0.9861111111111112,
+    "risk_diff": -0.05555555555555558,
+    "discordant": [
+     2,
+     10
+    ],
+    "odds_ratio": 0.2,
+    "p_raw": 0.03857421875,
+    "p_holm": 0.125
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_haiku",
+    "label": "committee vs solo member-model (H1)",
+    "acc_a": 1.0,
+    "acc_b": 0.9375,
+    "risk_diff": 0.0625,
+    "discordant": [
+     3,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 0.25,
+    "p_holm": 0.5
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_sonnet",
+    "label": "committee vs solo mid-model (H1)",
+    "acc_a": 1.0,
+    "acc_b": 1.0,
+    "risk_diff": 0.0,
+    "discordant": [
+     0,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   }
+  ],
+  "compliance": {
+   "pre": 44,
+   "post": 29,
+   "n": 144,
+   "pre_rate": 0.3055555555555556,
+   "post_rate": 0.2013888888888889,
+   "pre_ci": [
+    0.23618327134170236,
+    0.38503258754725644
+   ],
+   "post_ci": [
+    0.14403885252879595,
+    0.2742569307649621
+   ],
+   "effective_k": 0.3055555555555556
+  }
+ },
+ "_trend": {
+  "pre_ks": [
+   46,
+   62,
+   64,
+   44
+  ],
+  "ns": [
+   144,
+   180,
+   144,
+   144
+  ],
+  "z": 0.3374844297878493,
+  "p": 0.7357517476350346,
+  "labels": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ]
+ }
+}

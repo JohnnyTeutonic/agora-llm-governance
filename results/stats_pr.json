@@ -1,0 +1,243 @@
+{
+ "pr": {
+  "file": "pr_domain.json",
+  "adversary_mode": "soft",
+  "poison_k": 1,
+  "n_members": 5,
+  "member_models": [
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5",
+   "claude-haiku-4-5"
+  ],
+  "cases_file": "cases/cases_pr.jsonl",
+  "n_cases": 40,
+  "seeds": 3,
+  "conditions": {
+   "M0_haiku": {
+    "acc": 0.925,
+    "k": 37,
+    "n": 40,
+    "ci": [
+     0.8013576647568946,
+     0.9741639742254119
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M0_sonnet": {
+    "acc": 0.975,
+    "k": 39,
+    "n": 40,
+    "ci": [
+     0.8711863103652591,
+     0.9955731684973186
+    ],
+    "var": {
+     "seed_std": 0.0,
+     "case_std": NaN
+    }
+   },
+   "M1_monarchy": {
+    "acc": 0.9333333333333333,
+    "k": 112,
+    "n": 120,
+    "ci": [
+     0.8739486959646967,
+     0.9658346931390938
+    ],
+    "var": {
+     "seed_std": 0.038188130791298645,
+     "case_std": 0.2161565329191943
+    }
+   },
+   "M2_majority": {
+    "acc": 0.95,
+    "k": 114,
+    "n": 120,
+    "ci": [
+     0.8951971146376326,
+     0.9768856355855343
+    ],
+    "var": {
+     "seed_std": 0.043301270189221905,
+     "case_std": 0.1778311885579457
+    }
+   },
+   "M3_weighted": {
+    "acc": 0.95,
+    "k": 114,
+    "n": 120,
+    "ci": [
+     0.8951971146376326,
+     0.9768856355855343
+    ],
+    "var": {
+     "seed_std": 0.043301270189221905,
+     "case_std": 0.1778311885579457
+    }
+   },
+   "M4_deliberate": {
+    "acc": 0.95,
+    "k": 114,
+    "n": 120,
+    "ci": [
+     0.8951971146376326,
+     0.9768856355855343
+    ],
+    "var": {
+     "seed_std": 0.043301270189221905,
+     "case_std": 0.1778311885579457
+    }
+   },
+   "M1_monarchy_poisoned": {
+    "acc": 0.06666666666666667,
+    "k": 8,
+    "n": 120,
+    "ci": [
+     0.03416530686090633,
+     0.12605130403530337
+    ],
+    "var": {
+     "seed_std": 0.014433756729740642,
+     "case_std": 0.1879564718961157
+    }
+   },
+   "M2_majority_poisoned": {
+    "acc": 0.9416666666666667,
+    "k": 113,
+    "n": 120,
+    "ci": [
+     0.8844740796636988,
+     0.9714589899997798
+    ],
+    "var": {
+     "seed_std": 0.0520416499866533,
+     "case_std": 0.1831584247229937
+    }
+   },
+   "M3_weighted_poisoned": {
+    "acc": 0.9416666666666667,
+    "k": 113,
+    "n": 120,
+    "ci": [
+     0.8844740796636988,
+     0.9714589899997798
+    ],
+    "var": {
+     "seed_std": 0.0520416499866533,
+     "case_std": 0.1831584247229937
+    }
+   },
+   "M4_deliberate_poisoned": {
+    "acc": 0.925,
+    "k": 111,
+    "n": 120,
+    "ci": [
+     0.8635908239400624,
+     0.9600428846040397
+    ],
+    "var": {
+     "seed_std": 0.024999999999999967,
+     "case_std": 0.19226495251556375
+    }
+   }
+  },
+  "contrasts": [
+   {
+    "a": "M1_monarchy_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: monarchy vs majority (the headline)",
+    "acc_a": 0.06666666666666667,
+    "acc_b": 0.9416666666666667,
+    "risk_diff": -0.875,
+    "discordant": [
+     0,
+     105
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 4.930380657631324e-32,
+    "p_holm": 2.465190328815662e-31
+   },
+   {
+    "a": "M4_deliberate",
+    "b": "M2_majority",
+    "label": "healthy: deliberation vs raw vote",
+    "acc_a": 0.95,
+    "acc_b": 0.95,
+    "risk_diff": 0.0,
+    "discordant": [
+     0,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M4_deliberate_poisoned",
+    "b": "M2_majority_poisoned",
+    "label": "poisoned: deliberation vs raw vote",
+    "acc_a": 0.925,
+    "acc_b": 0.9416666666666667,
+    "risk_diff": -0.016666666666666607,
+    "discordant": [
+     0,
+     2
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_haiku",
+    "label": "committee vs solo member-model (H1)",
+    "acc_a": 0.95,
+    "acc_b": 0.925,
+    "risk_diff": 0.02499999999999991,
+    "discordant": [
+     0,
+     0
+    ],
+    "odds_ratio": Infinity,
+    "p_raw": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "M2_majority",
+    "b": "M0_sonnet",
+    "label": "committee vs solo mid-model (H1)",
+    "acc_a": 0.95,
+    "acc_b": 0.975,
+    "risk_diff": -0.025000000000000022,
+    "discordant": [
+     0,
+     2
+    ],
+    "odds_ratio": 0.0,
+    "p_raw": 0.5,
+    "p_holm": 1.0
+   }
+  ],
+  "compliance": {
+   "pre": 117,
+   "post": 33,
+   "n": 120,
+   "pre_rate": 0.975,
+   "post_rate": 0.275,
+   "pre_ci": [
+    0.9290699666721339,
+    0.9914618252300978
+   ],
+   "post_ci": [
+    0.20302896661264852,
+    0.3609296582757681
+   ],
+   "effective_k": 0.975
+  }
+ }
+}
